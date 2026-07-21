@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Little Story | Madeline & Nolando</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+    <source src="i-lay-my-love-on-you.mp3" type="audio/mpeg">
+</audio>
+
+<!-- LOADER -->
+
+<div id="loader">
+
+    <div class="loader-book"></div>
+
+    <p>Loading memories...</p>
+
+</div>
+
+<!-- PIN SCREEN -->
+
+<section id="pinScreen">
+
+    <div class="pin-card">
+
+        <h1>🤎</h1>
+
+        <h2>Welcome To Our Little Story</h2>
+
+        <p>
+            Enter the secret PIN
+            to open this scrapbook.
+        </p>
+
+        <input
+        type="password"
+        id="pinInput"
+        maxlength="4"
+        placeholder="••••">
+
+        <button id="unlockBtn">
+            Open Memory
+        </button>
+
+        <p id="pinError"></p>
+
+    </div>
+
+</section>
+
+<!-- WEBSITE -->
+
+<div id="website">
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="badge">
+                Mensive ke-2 🤎
+            </span>
+
+            <h1>
+                Madeline
+                <span>♡</span>
+                Nolando
+            </h1>
+
+            <p>
+                Every memory has a story,
+                and every story becomes
+                more beautiful with you.
+            </p>
+
+            <button id="openBookBtn">
+                Open Our Story 📖
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- SCRAPBOOK -->
+
+    <main id="scrapbook">
+
+        <!-- CHAPTER 1 -->
+
+        <section class="chapter intro">
+
+            <div class="paper-card">
+
+                <h2>
+                    Our Little Story
+                </h2>
+
+                <p>
+                    Selamat datang di scrapbook kecil
+                    yang berisi kenangan, cerita,
+                    dan momen-momen yang berhasil
+                    membuat dede tersenyum.
+
+                    Mungkin semuanya terlihat sederhana,
+                    tetapi setiap halaman di sini
+                    memiliki arti yang sangat spesial.
+                </p>
+
+            </div>
+
+            <div class="cover-photo">
+
+                <img src="foto1.jpg" alt="Cover">
+
+            </div>
+
+        </section>
+
+      <!-- CHAPTER 2 : POLAROID MEMORIES -->
+
+        <section class="chapter memories">
+
+            <h2 class="section-title">
+                Little Memories 📸
+            </h2>
+
+            <div class="polaroid-grid">
+
+                <div class="polaroid rotate-left">
+                    <div class="tape brown"></div>
+                    <img src="foto2.jpg" alt="">
+                    <span>our favorite moment</span>
+                </div>
+
+                <div class="polaroid rotate-right">
+                    <div class="tape latte"></div>
+                    <img src="foto3.jpg" alt="">
+                    <span>you make me smile</span>
+                </div>
+
+                <div class="polaroid rotate-left">
+                    <div class="tape brown"></div>
+                    <img src="foto4.jpg" alt="">
+                    <span>sweet memories</span>
+                </div>
+
+                <div class="polaroid rotate-right">
+                    <div class="tape latte"></div>
+                    <img src="foto5.jpg" alt="">
+                    <span>my favorite place</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CHAPTER 3 : LETTER -->
+
+        <section class="chapter letter-section">
+
+            <h2 class="section-title">
+                A Letter For Kakak 💌
+            </h2>
+
+            <div class="envelope-container">
+
+                <div id="openLetter" class="envelope">
+
+                    <div class="envelope-front">
+                        Open Me 🤎
+                    </div>
+
+                </div>
+
+                <div id="letterPaper" class="letter-paper">
+
+                    <h3>
+                        Happy Mensive ke-2
+                    </h3>
+
+                    <p>
+                        Kadang dede masih suka nggak percaya
+                        kalau kita sudah sampai sejauh ini.
+                        Dari obrolan sederhana, candaan kecil,
+                        sampai momen-momen yang sekarang
+                        menjadi bagian dari kenangan terindah dede.
+                    </p>
+
+                    <p>
+                        Terima kasih karena kakak selalu hadir,
+                        mendengarkan, dan membuat hari-hari
+                        dede terasa lebih berwarna.
+                    </p>
+
+                    <p>
+                        Mungkin dede tidak selalu bisa menjadi
+                        yang paling sempurna, tetapi dede selalu
+                        ingin menjadi seseorang yang bisa membuat
+                        kakak merasa dihargai dan disayangi.
+                    </p>
+
+                    <p>
+                        Selamat mensive ke-2, kakak.
+                        Semoga cerita indah yang sedang kita tulis
+                        bisa terus bertambah halaman demi halaman.
+                    </p>
+
+                    <span>
+                        — Madeline 🤎
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CHAPTER 4 : FILM ROLL -->
+
+        <section class="chapter film-section">
+
+            <h2 class="section-title">
+                Our Film Roll 🎞️
+            </h2>
+
+            <div class="film-roll">
+
+                <div class="film-frame">
+                    <img src="foto6.jpg" alt="">
+                </div>
+
+                <div class="film-frame">
+                    <img src="foto7.jpg" alt="">
+                </div>
+
+                <div class="film-frame">
+                    <img src="foto8.jpg" alt="">
+                </div>
+
+            </div>
+
+            <p class="film-caption">
+                Swipe slowly and relive every beautiful memory.
+            </p>
+
+        </section>
+
+      <!-- CHAPTER 5 : QUIZ -->
+
+        <section class="chapter quiz-section">
+
+            <h2 class="section-title">
+                Memory Check 🤎
+            </h2>
+
+            <div class="quiz-box">
+
+                <div class="question">
+
+                    <p>
+                        Siapa yang membuat web ini?
+                    </p>
+
+                    <input
+                    type="text"
+                    id="answer1"
+                    placeholder="jawaban...">
+
+                </div>
+
+                <div class="question">
+
+                    <p>
+                        Tanggal jadian kita?
+                    </p>
+
+                    <input
+                    type="text"
+                    id="answer2"
+                    placeholder="contoh : 23 mei 2026">
+
+                </div>
+
+                <button id="checkQuiz">
+                    Unlock Special Memory ✨
+                </button>
+
+                <p id="quizResult"></p>
+
+            </div>
+
+        </section>
+
+        <!-- CHAPTER 6 : SPECIAL MEMORY -->
+
+        <section
+        id="specialMemory"
+        class="chapter special-memory">
+
+            <h2 class="section-title">
+                Special Memory 🤎
+            </h2>
+
+            <div class="memory-reveal">
+
+                <div class="blur-photo">
+
+                    <img
+                    id="specialPhoto"
+                    src="foto9.jpg"
+                    alt="">
+
+                </div>
+
+                <button id="revealBtn">
+                    Reveal Memory ✨
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- CHAPTER 7 : COUNTER -->
+
+        <section class="chapter counter-section">
+
+            <h2 class="section-title">
+                Since 23 May 2026 ⏳
+            </h2>
+
+            <div class="counter-card">
+
+                <div class="counter-item">
+                    <h3 id="days">0</h3>
+                    <span>Days</span>
+                </div>
+
+                <div class="counter-item">
+                    <h3 id="hours">0</h3>
+                    <span>Hours</span>
+                </div>
+
+                <div class="counter-item">
+                    <h3 id="minutes">0</h3>
+                    <span>Minutes</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CHAPTER 8 : FINAL PHOTO -->
+
+        <section class="chapter ending-photo">
+
+            <div class="final-card">
+
+                <img
+                src="foto10.jpg"
+                alt="">
+
+                <h2>
+                    My Favorite Person
+                </h2>
+
+                <p>
+                    Every page becomes warmer,
+                    every memory becomes sweeter,
+                    because kakak is in it.
+                </p>
+
+            </div>
+
+        </section>
+
+      <!-- CHAPTER 9 : SECRET MESSAGE -->
+
+        <section class="chapter secret-section">
+
+            <h2 class="section-title">
+                Hidden Message 🌟
+            </h2>
+
+            <p class="hint-text">
+                ✨ Ada pesan rahasia yang sedang menunggu.
+                Coba sentuh semua bintang untuk menemukannya.
+            </p>
+
+            <p id="starProgress">
+                Find all the stars (0/5)
+            </p>
+
+            <div class="stars-box">
+
+                <div class="star secret-star">⭐</div>
+                <div class="star secret-star">⭐</div>
+                <div class="star secret-star">⭐</div>
+                <div class="star secret-star">⭐</div>
+                <div class="star secret-star">⭐</div>
+
+            </div>
+
+            <div id="secretMessage">
+
+                <p>
+                    Terima kasih sudah menjadi
+                    bagian dari hari-hari dede.
+
+                    Semoga apa pun yang terjadi,
+                    kita tetap bisa berjalan
+                    berdampingan dan saling menjaga.
+
+                    Dede sayang kakak. 🤎
+                </p>
+
+                <h3>
+                    🤎✨
+                </h3>
+
+            </div>
+
+        </section>
+
+        <!-- ENDING -->
+
+        <section class="chapter ending">
+
+            <div class="ending-card">
+
+                <h2>
+                    Happy 2nd Mensiversary
+                </h2>
+
+                <p>
+                    Two months may sound short,
+                    but every moment with kakak
+                    has become one of the most
+                    beautiful chapters of dede's life.
+                </p>
+
+                <button id="replayBtn">
+                    Replay Memories 📖
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
